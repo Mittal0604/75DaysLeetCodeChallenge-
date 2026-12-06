@@ -115,6 +115,7 @@
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
 | [2469-convert-the-temperature](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2469-convert-the-temperature/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3343-count-number-of-balanced-permutations](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3343-count-number-of-balanced-permutations/) | Hard |
 | [3536-maximum-product-of-two-digits](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -351,6 +352,7 @@
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3689-maximum-total-subarray-value-i](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 | [3731-find-missing-elements](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3731-find-missing-elements/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -395,6 +397,7 @@
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
+| [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3731-find-missing-elements](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3731-find-missing-elements/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
