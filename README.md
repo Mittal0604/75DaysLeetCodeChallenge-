@@ -343,6 +343,7 @@
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2064-minimized-maximum-of-products-distributed-to-any-store/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -395,6 +396,7 @@
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [2215-find-the-difference-of-two-arrays](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
