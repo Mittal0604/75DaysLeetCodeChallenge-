@@ -360,6 +360,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3689-maximum-total-subarray-value-i](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3689-maximum-total-subarray-value-i/) | Medium |
 | [3731-find-missing-elements](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3731-find-missing-elements/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -452,6 +453,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3731-find-missing-elements](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3731-find-missing-elements/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -473,6 +475,7 @@
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2404-most-frequent-even-element/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3467-transform-array-by-parity/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
