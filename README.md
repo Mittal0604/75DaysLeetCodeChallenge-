@@ -39,6 +39,7 @@
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1528-shuffle-string](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1528-shuffle-string/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2942-find-words-containing-character](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2942-find-words-containing-character/) | Easy |
 | [3110-score-of-a-string](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3110-score-of-a-string/) | Easy |
 | [3136-valid-word](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3136-valid-word/) | Easy |
@@ -349,6 +350,7 @@
 | [1848-minimum-distance-to-the-target-element](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1848-minimum-distance-to-the-target-element/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1929-concatenation-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2064-minimized-maximum-of-products-distributed-to-any-store/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -551,6 +553,7 @@
 | [0735-asteroid-collision](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/0735-asteroid-collision/) | Medium |
 | [1518-water-bottles](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1518-water-bottles/) | Easy |
 | [1929-concatenation-of-array](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/1929-concatenation-of-array/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Prefix Sum
