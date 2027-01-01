@@ -216,6 +216,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0268-missing-number](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0349-intersection-of-two-arrays](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -871,6 +872,7 @@
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/Mittal0604/75DaysLeetCodeChallenge-/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 ## Pigeonhole Principle
 | Problem Name | Difficulty |
